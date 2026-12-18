@@ -1,0 +1,1095 @@
+[
+  {
+    "id": "sm-001",
+    "name": "Traditional Gold Haram",
+    "category": "Gold Harams",
+    "priceInr": 485000,
+    "weightGrams": 68.5,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "Hand-Chiseled Temple Nakshi",
+    "stoneType": "Kemp Rubies, Emeralds & Fresh Pearls",
+    "description": "A regal heirloom long haram sculpted in 22K 916 BIS hallmarked gold, crowned with a seated Goddess Lakshmi medallion flanked by mango paisley links and natural pearl clusters.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_01.jpg",
+    "featured": true,
+    "tag": "Signature Piece",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "sm-002",
+    "name": "Temple Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 312000,
+    "weightGrams": 44.2,
+    "origin": "Kumbakonam Guild",
+    "craftStyle": "Deep Relief Kemp Setting",
+    "stoneType": "Cabochon Rubies & Panna Emeralds",
+    "description": "Inspired by Chola-era sanctum reliefs, this collar-length temple necklace pairs sculpted lotus arches with rich crimson Kemp stones and delicate gold bead edging.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_03.jpg",
+    "featured": true,
+    "tag": "Bridal Classic",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "sm-003",
+    "name": "Gold Jhumka Earrings",
+    "category": "Jhumka & Earrings",
+    "priceInr": 128500,
+    "weightGrams": 18.4,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Filigree Bell & Peacock Nakshi",
+    "stoneType": "Kemp Rubies & Hyderabadi Pearls",
+    "description": "Hand-domed temple jhumkas crowned with twin dancing peacock studs, intricately perforated floral bells, and cascading rows of lustrous freshwater pearls.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_05.jpg",
+    "featured": true,
+    "tag": "Bestseller",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "sm-004",
+    "name": "Gold Vaddanam",
+    "category": "Gold Vaddanam",
+    "priceInr": 645000,
+    "weightGrams": 92,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "3D Ashtalakshmi Nakshi Belt",
+    "stoneType": "Burmese Kemp & Emerald Drops",
+    "description": "A ceremonial South Indian bridal waist belt featuring Goddess Lakshmi enthroned amidst temple elephants and peacocks, engineered with flexible articulated gold links.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_09.jpg",
+    "featured": true,
+    "tag": "Muhurtham Vault",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "sm-005",
+    "name": "Antique Gold Bangles",
+    "category": "Antique Bangles",
+    "priceInr": 276000,
+    "weightGrams": 39.5,
+    "origin": "Karaikudi Chettinad Guild",
+    "craftStyle": "Heavy Screw-Clasp Temple Kada",
+    "stoneType": "Uncut Polki & Kemp Rubies",
+    "description": "A matched pair of broad antique Nakshi bangles framed by granulated gold rava beads, floral ruby rosettes, and fine heritage engraving along the inner shank.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_10.jpg",
+    "featured": true,
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "sm-006",
+    "name": "Bridal Jewellery Set",
+    "category": "Bridal Sets",
+    "priceInr": 1290000,
+    "weightGrams": 182,
+    "origin": "Mylapore Royal Vault",
+    "craftStyle": "Complete 6-Piece Muhurtham Suite",
+    "stoneType": "Kemp Rubies, Emeralds & Pearls",
+    "description": "Our flagship bridal ensemble uniting a Manga Mala, Kasu Haram, Temple Jhumkas, Netti Chutti Maang Tikka, and Peacock Vanki armlet in harmonized 22K gold.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_13.jpg",
+    "featured": true,
+    "tag": "Limited Edition",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte Suite",
+      "Heirloom Geru Finish Suite"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "sm-007",
+    "name": "Lakshmi Kasu Mala Haram",
+    "category": "Gold Harams",
+    "priceInr": 540000,
+    "weightGrams": 76,
+    "origin": "Thrissur Heritage Bench",
+    "craftStyle": "108 Coin Overlapping Temple Work",
+    "stoneType": "Kemp Center Padakkam",
+    "description": "Overlapping embossed gold Lakshmi coins arranged in a fluid drape, terminating in an ornate ruby-rimmed lotus pendant.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_02.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-008",
+    "name": "Manga Mala Paisley Haram",
+    "category": "Gold Harams",
+    "priceInr": 428000,
+    "weightGrams": 60.4,
+    "origin": "Nagercoil Craft Studio",
+    "craftStyle": "Traditional Mango Motif Kemp",
+    "stoneType": "Deep Crimson Kemp & Green Glass",
+    "description": "Sacred mango buds inlaid with hand-cut crimson Kemp stones, finished with crisp gold rava granulation and pearl fringe.",
+    "motifType": "mango",
+    "image": "/src/assets/images/jewellery_haram_necklace_1797350172830.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-009",
+    "name": "Mullai Mottu Jasmine Haram",
+    "category": "Gold Harams",
+    "priceInr": 365000,
+    "weightGrams": 51.8,
+    "origin": "Palakkad Goldsmiths",
+    "craftStyle": "Double-Strand Jasmine Bud Chain",
+    "stoneType": "Pure 22K Unset Gold",
+    "description": "Inspired by fresh Madurai jasmine garlands, delicate sculpted buds interlock seamlessly for effortless Muhurtham layering.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_46.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-010",
+    "name": "Mayil Peacock Nakshi Haram",
+    "category": "Gold Harams",
+    "priceInr": 598000,
+    "weightGrams": 84.2,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "High-Relief Peacock Repoussé",
+    "stoneType": "Ruby, Emerald & Pearl Clusters",
+    "description": "Twin courting peacocks frame an architectural temple gopuram pendant with hand-knotted South Sea pearl tassels.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_35.jpg",
+    "tag": "Artisan Reserve",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-011",
+    "name": "Guttapusalu Pearl Cascade Haram",
+    "category": "Gold Harams",
+    "priceInr": 512000,
+    "weightGrams": 71.5,
+    "origin": "Hyderabad Charminar Guild",
+    "craftStyle": "Bunched Pearl & Gold Fringe",
+    "stoneType": "Natural Pearls & Kemp Rubies",
+    "description": "A classic coastal Andhra bridal silhouette woven with dense bunches of hand-strung pearls suspended beneath golden floral rosettes.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_33.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-012",
+    "name": "Ashtalakshmi Eight-Form Haram",
+    "category": "Gold Harams",
+    "priceInr": 685000,
+    "weightGrams": 96.8,
+    "origin": "Kumbakonam Guild",
+    "craftStyle": "Iconographic Temple Carving",
+    "stoneType": "Natural Spinels & Emeralds",
+    "description": "Eight sacred manifestations of Goddess Lakshmi sculpted individually along a ceremonial 28-inch bridal chain.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_18.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-013",
+    "name": "Chola Heritage Three-Layer Haram",
+    "category": "Gold Harams",
+    "priceInr": 790000,
+    "weightGrams": 112,
+    "origin": "Thanjavur Atelier",
+    "craftStyle": "Layered Royal Temple Drape",
+    "stoneType": "Pigeon-Blood Kemp & Pearls",
+    "description": "Three graduated tiers of coin, floral, and nakshi medallions engineered to frame silk Kanjeevaram borders effortlessly.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_41.jpg",
+    "tag": "Heirloom Grade",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-014",
+    "name": "Panna Emerald Kemp Long Haram",
+    "category": "Gold Harams",
+    "priceInr": 462000,
+    "weightGrams": 64.9,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Bezel-Set Emerald Temple Chain",
+    "stoneType": "Emerald Cabochons & Rubies",
+    "description": "Luminous emerald cabochons alternate with carved gold kalash beads, leading to a bold crescent medallion.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_43.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-015",
+    "name": "Kundan Temple Bridal Haram",
+    "category": "Gold Harams",
+    "priceInr": 625000,
+    "weightGrams": 88,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "Polki-Meets-Nakshi Fusion",
+    "stoneType": "Uncut Polki Diamonds & Rubies",
+    "description": "Bridging royal Deccan Kundan setting with southern temple motifs for reception and Muhurtham grandeur.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_16.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte (24 in)",
+      "Geru Antique Finish (26 in)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-016",
+    "name": "Kemp Attigai Bridal Choker",
+    "category": "Temple Necklaces",
+    "priceInr": 248000,
+    "weightGrams": 35.2,
+    "origin": "Nagercoil Craft Studio",
+    "craftStyle": "Close-Fitting Kemp Collar",
+    "stoneType": "Square-Cut Kemp Rubies",
+    "description": "An iconic Tamil bridal choker sitting flush at the collarbone, densely set with hand-foiled square Kemp stones.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_04.jpg",
+    "tag": "Bridal Essential",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-017",
+    "name": "Palakka Emerald Leaf Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 224000,
+    "weightGrams": 31.8,
+    "origin": "Thrissur Heritage Bench",
+    "craftStyle": "Kerala Traditional Palakka",
+    "stoneType": "Forest Green Enamel & Stones",
+    "description": "Leaf-shaped green Palakka pendants framed in 22K gold rope borders, quintessential for Kerala bridal ceremonies.",
+    "motifType": "mango",
+    "image": "/src/assets/images/jewellery_31.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-018",
+    "name": "Nagapadam Serpent Hood Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 268000,
+    "weightGrams": 38,
+    "origin": "Travancore Artisan Guild",
+    "craftStyle": "Sculpted Cobra-Hood Motifs",
+    "stoneType": "Ruby & White Topaz",
+    "description": "A revered heritage pattern of scalloped serpent-hood crescents strung on braided golden silk.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_19.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-019",
+    "name": "Poothali Floral Blossom Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 294000,
+    "weightGrams": 41.6,
+    "origin": "Kochi Gold House",
+    "craftStyle": "Delicate Botanical Repoussé",
+    "stoneType": "Pure 22K Antique Gold",
+    "description": "Interlocking jasmine blossoms and tiny temple bells cast a radiant golden halo around the neckline.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_29.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-020",
+    "name": "Tanjore Guttapusalu Choker",
+    "category": "Temple Necklaces",
+    "priceInr": 342000,
+    "weightGrams": 48.5,
+    "origin": "Thanjavur Atelier",
+    "craftStyle": "Pearl Cluster Collar",
+    "stoneType": "Basra-Style Pearls & Rubies",
+    "description": "A sculpted central Lakshmi crest surrounded by undulating rows of pearl clusters and gold drops.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_28.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-021",
+    "name": "Surya Padakkam Short Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 279000,
+    "weightGrams": 39.4,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "Sunburst Medallion Collar",
+    "stoneType": "Ruby, Emerald & Pearl",
+    "description": "Radiating golden sun-ray spokes center a temple pendant on a supple herringbone gold mesh strap.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_34.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-022",
+    "name": "Tulsi Mani Sacred Bead Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 196000,
+    "weightGrams": 27.9,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Granulated Rava Bead Mala",
+    "stoneType": "Kemp Side Brooches",
+    "description": "Hollow hand-granulated gold beads strung with twin peacock side brooches for graceful daytime ceremonies.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_14.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-023",
+    "name": "Rajashri Polki Temple Collar",
+    "category": "Temple Necklaces",
+    "priceInr": 389000,
+    "weightGrams": 54.6,
+    "origin": "Hyderabad Charminar Guild",
+    "craftStyle": "Kundan & Nakshi Collar",
+    "stoneType": "Uncut Polki & Green Beads",
+    "description": "Broad geometric temple panels inset with luminous Polki stones and delicate emerald bead drops.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_48.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-024",
+    "name": "Meenakshi Peacock Kemp Necklace",
+    "category": "Temple Necklaces",
+    "priceInr": 334000,
+    "weightGrams": 47,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Twin Peacock Arch Collar",
+    "stoneType": "Kemp Rubies & Emeralds",
+    "description": "Inspired by Madurai temple corridors, featuring arched peacock filigree and a central Devi pendant.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_15.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Matte Finish",
+      "Bright Temple Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-025",
+    "name": "Jimikki Kammal with Mattal Chains",
+    "category": "Jhumka & Earrings",
+    "priceInr": 158000,
+    "weightGrams": 22.6,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "Traditional Bridal Ear-Chain Pair",
+    "stoneType": "Kemp Rubies & Pearl Strands",
+    "description": "Classic South Indian bridal jimikki paired with triple pearl-and-gold mattal hair chains for weight distribution.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_06.jpg",
+    "tag": "Bridal Complete",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-026",
+    "name": "Chandbali Crescent Pearl Jhumkas",
+    "category": "Jhumka & Earrings",
+    "priceInr": 142000,
+    "weightGrams": 20.1,
+    "origin": "Hyderabad Charminar Guild",
+    "craftStyle": "Crescent Moon Filigree",
+    "stoneType": "Freshwater Pearls & Rubies",
+    "description": "Crescent Chandbali tops suspending delicately chased temple bells finished with swaying pearl droplets.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_07.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-027",
+    "name": "Kemp Dome Bridal Jhumkas",
+    "category": "Jhumka & Earrings",
+    "priceInr": 118000,
+    "weightGrams": 16.8,
+    "origin": "Nagercoil Craft Studio",
+    "craftStyle": "All-Around Kemp Stone Dome",
+    "stoneType": "Cabochon Rubies & Emeralds",
+    "description": "Bold domed bells densely encrusted with crimson Kemp stones and capped by gold lotus studs.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_21.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-028",
+    "name": "Lakshmi Coin Stud & Bell Drops",
+    "category": "Jhumka & Earrings",
+    "priceInr": 109000,
+    "weightGrams": 15.4,
+    "origin": "Kumbakonam Guild",
+    "craftStyle": "Kasu Stud with Mini Jhumka",
+    "stoneType": "Pure 22K Matte Gold",
+    "description": "Embossed Lakshmi coin ear studs suspending petite carved bells for Sangeet and pre-wedding rituals.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_jhumka_earrings_1797350172927.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-029",
+    "name": "Bahubali Three-Tier Ear Jhumkas",
+    "category": "Jhumka & Earrings",
+    "priceInr": 184000,
+    "weightGrams": 26.2,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "Triple Pearl Mattal & Jhumka",
+    "stoneType": "Pearls, Rubies & Emeralds",
+    "description": "Grand multi-tiered bridal jhumkas linked to sweeping pearl-clustered ear chains that frame the profile.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_20.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-030",
+    "name": "Nattu Thodu Heritage Ear Tops",
+    "category": "Jhumka & Earrings",
+    "priceInr": 89500,
+    "weightGrams": 12.6,
+    "origin": "Karaikudi Chettinad Guild",
+    "craftStyle": "Floral Cluster Studs",
+    "stoneType": "Kemp Rubies & White Stones",
+    "description": "Traditional Chettinad eight-petal floral ear studs crafted with deep-set Kemp stones and gold screw backs.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_22.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-031",
+    "name": "Uncut Polki Temple Drops",
+    "category": "Jhumka & Earrings",
+    "priceInr": 166000,
+    "weightGrams": 23.4,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "Polki & Nakshi Chandelier",
+    "stoneType": "Uncut Polki & Pearl Drops",
+    "description": "Luminous Polki diamond-cut top clusters meeting carved golden temple bells with soft pearl fringe.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_36.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-032",
+    "name": "Mayura Feather Filigree Jhumkas",
+    "category": "Jhumka & Earrings",
+    "priceInr": 135000,
+    "weightGrams": 19.2,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Openwork Feather Jhumka",
+    "stoneType": "Emerald & Ruby Accents",
+    "description": "Feather-light pierced gold bells reflecting temple lamp glow with emerald cabochon crests.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_38.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "With Basra Pearl Drops",
+      "With Gold Ghungroo Drops"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-033",
+    "name": "Peacock Nakshi Oddiyanam Belt",
+    "category": "Gold Vaddanam",
+    "priceInr": 580000,
+    "weightGrams": 82.5,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "Articulated Peacock Waistband",
+    "stoneType": "Kemp Rubies & Gold Drops",
+    "description": "Twin plumed peacocks guard a sculpted floral medallion along a supple hinged belt tailored for silk sarees.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_23.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-034",
+    "name": "Kemp Ruby Bridal Vaddanam",
+    "category": "Gold Vaddanam",
+    "priceInr": 615000,
+    "weightGrams": 87.2,
+    "origin": "Nagercoil Craft Studio",
+    "craftStyle": "Kemp-Inlaid Temple Belt",
+    "stoneType": "Crimson Kemp & Pearls",
+    "description": "Richly studded with cabochon Kemp rubies set in deep matte antique gold with scalloped pearl fringe.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_32.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-035",
+    "name": "Kasu Coin Heritage Vaddanam",
+    "category": "Gold Vaddanam",
+    "priceInr": 535000,
+    "weightGrams": 75.8,
+    "origin": "Thrissur Heritage Bench",
+    "craftStyle": "Lakshmi Coin Waist Belt",
+    "stoneType": "Pure 22K Coin Relief",
+    "description": "Interlocking sacred Lakshmi coins form a shimmering golden sash anchored by an engraved central buckle.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_vaddanam_belt_1797350174569.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-036",
+    "name": "Padmavati Lotus Relief Oddiyanam",
+    "category": "Gold Vaddanam",
+    "priceInr": 695000,
+    "weightGrams": 98.4,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "High-Relief Temple Sculpture",
+    "stoneType": "Emeralds, Rubies & Pearls",
+    "description": "Museum-grade Nakshi artistry depicting blooming lotuses and ceremonial elephants across a bold bridal belt.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_37.jpg",
+    "tag": "Masterpiece",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-037",
+    "name": "Slim Temple Mesh Vaddanam",
+    "category": "Gold Vaddanam",
+    "priceInr": 410000,
+    "weightGrams": 58,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Supple Woven Gold Strap",
+    "stoneType": "Ruby Center Medallion",
+    "description": "A sleek, lightweight bridal waist belt designed for effortless comfort across multi-hour wedding rituals.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_26.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-038",
+    "name": "Reversible Antique Oddiyanam",
+    "category": "Gold Vaddanam",
+    "priceInr": 660000,
+    "weightGrams": 93.6,
+    "origin": "Kumbakonam Guild",
+    "craftStyle": "Dual-Face Nakshi & Plain Gold",
+    "stoneType": "Kemp & Uncut Stones",
+    "description": "Engineered with an ornate Kemp Nakshi front and a smooth sculpted gold reverse for versatile styling.",
+    "motifType": "mango",
+    "image": "/src/assets/images/jewellery_11.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Adjustable 28–34 in",
+      "Bridal Custom 32–38 in"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-039",
+    "name": "Nakshi Lakshmi Bridal Kada",
+    "category": "Antique Bangles",
+    "priceInr": 298000,
+    "weightGrams": 42.4,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "Single Heavy Hinge Kada Pair",
+    "stoneType": "Rubies & Rava Beads",
+    "description": "Sculpted Goddess Lakshmi niches framed by tiny gold bead borders and hidden precision screw hinges.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_45.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-040",
+    "name": "Kemp Valayal Set of Four",
+    "category": "Antique Bangles",
+    "priceInr": 348000,
+    "weightGrams": 49.6,
+    "origin": "Nagercoil Craft Studio",
+    "craftStyle": "4-Bangle Bridal Stack",
+    "stoneType": "Crimson Kemp & Emeralds",
+    "description": "Four harmonious temple bangles meant to flank glass wedding bangles with alternating ruby and emerald stones.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_12.jpg",
+    "tag": "Set of 4",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-041",
+    "name": "Mango Motif Bridal Gajulu",
+    "category": "Antique Bangles",
+    "priceInr": 232000,
+    "weightGrams": 33,
+    "origin": "Vijayawada Craft Bench",
+    "craftStyle": "Paisley Relief Bangle Pair",
+    "stoneType": "Pure 22K Antique Gold",
+    "description": "Traditional Telugu bridal paisley bangles embossed with crisp mango silhouettes and matte-burnished edges.",
+    "motifType": "mango",
+    "image": "/src/assets/images/jewellery_bangles_kada_1797350174918.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-042",
+    "name": "Pearl & Ruby Paachi Bangles",
+    "category": "Antique Bangles",
+    "priceInr": 264000,
+    "weightGrams": 37.5,
+    "origin": "Hyderabad Charminar Guild",
+    "craftStyle": "Pearl-Bordered Kundan Bangles",
+    "stoneType": "Freshwater Pearls & Rubies",
+    "description": "Luminous rows of hand-wired pearls border Kemp ruby florets along a substantial antique gold band.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_25.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-043",
+    "name": "Peacock Screw-Clasp Kangans",
+    "category": "Antique Bangles",
+    "priceInr": 318000,
+    "weightGrams": 45.2,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Openable Mayil Kangans",
+    "stoneType": "Emerald Eyes & Rubies",
+    "description": "Paired peacock heads meet at a concealed screw clasp, offering effortless fit and sculptural presence.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_39.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-044",
+    "name": "Kasu Coin Temple Bangles",
+    "category": "Antique Bangles",
+    "priceInr": 245000,
+    "weightGrams": 34.8,
+    "origin": "Thrissur Heritage Bench",
+    "craftStyle": "Embossed Coin Rim Stack",
+    "stoneType": "Pure 22K Hallmarked Gold",
+    "description": "Continuous miniature Lakshmi coins circle the wrist in warm antique satin gold finish.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_42.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-045",
+    "name": "Tanjore Guttapusalu Wrist Kada",
+    "category": "Antique Bangles",
+    "priceInr": 288000,
+    "weightGrams": 41,
+    "origin": "Thanjavur Atelier",
+    "craftStyle": "Pearl-Draped Wide Kada",
+    "stoneType": "Pearls & Kemp Rubies",
+    "description": "A statement bridal wrist cuff adorned with delicate pearl tassels along the outer rim.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_44.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Size 2-4 (Pair)",
+      "Size 2-6 (Pair)"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-046",
+    "name": "Kanchipuram Muhurtham Bridal Suite",
+    "category": "Bridal Sets",
+    "priceInr": 1450000,
+    "weightGrams": 205,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "7-Piece Grand Temple Suite",
+    "stoneType": "Kemp Rubies, Emeralds & Pearls",
+    "description": "Includes Kemp Attigai choker, Lakshmi Haram, Kasu Mala, Oddiyanam, Jhumkas, Mattal, and Netti Chutti.",
+    "motifType": "lakshmi",
+    "image": "/src/assets/images/jewellery_bridal_set_1797350174066.jpg",
+    "tag": "Royal Muhurtham",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte Suite",
+      "Heirloom Geru Finish Suite"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-047",
+    "name": "Chettinad Nattukottai Bridal Set",
+    "category": "Bridal Sets",
+    "priceInr": 1120000,
+    "weightGrams": 158,
+    "origin": "Karaikudi Chettinad Guild",
+    "craftStyle": "Addigai, Gowri Shankar & Thodu",
+    "stoneType": "Burmese Rubies & Diamonds",
+    "description": "Curated around traditional Karaikudi heritage silhouettes including a Kemp Addigai, layered Kasu Mala, and Nattu Thodu.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_17.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte Suite",
+      "Heirloom Geru Finish Suite"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-048",
+    "name": "Telugu Pelli Pattu Bridal Ensemble",
+    "category": "Bridal Sets",
+    "priceInr": 1380000,
+    "weightGrams": 194.5,
+    "origin": "Hyderabad Charminar Guild",
+    "craftStyle": "Guttapusalu, Haram, Vanki & Papidi Billa",
+    "stoneType": "Natural Pearls, Polki & Kemp",
+    "description": "A complete Telugu bridal trousseau featuring a Guttapusalu choker, long Haram, Peacock Vanki, Vaddanam, and Papidi Billa.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/hero_bridal_jewellery_1797350173097.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte Suite",
+      "Heirloom Geru Finish Suite"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-049",
+    "name": "Kerala Kasavu Palakka Bridal Suite",
+    "category": "Bridal Sets",
+    "priceInr": 985000,
+    "weightGrams": 139,
+    "origin": "Thrissur Heritage Bench",
+    "craftStyle": "Palakka, Nagapadam, Kasu & Poothali",
+    "stoneType": "Emerald Palakka & Pure 22K Gold",
+    "description": "Five traditional Kerala bridal necklaces layered in descending lengths with matching Jimikki earrings.",
+    "motifType": "mango",
+    "image": "/src/assets/images/jewellery_40.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte Suite",
+      "Heirloom Geru Finish Suite"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-050",
+    "name": "Netti Chutti & Surya-Chandra Tikka",
+    "category": "Bridal Ornaments",
+    "priceInr": 164000,
+    "weightGrams": 23.2,
+    "origin": "Chennai Flagship Workshop",
+    "craftStyle": "3-Piece Forehead & Hair Ornament",
+    "stoneType": "Kemp Rubies & Pearls",
+    "description": "Traditional South Indian bridal forehead Netti Chutti paired with celestial Sun and Moon hair brooches.",
+    "motifType": "kalash",
+    "image": "/src/assets/images/jewellery_27.jpg",
+    "tag": "Bridal Forehead Set",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte",
+      "Classic 22K Yellow Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-051",
+    "name": "Kemp Peacock Vanki Armlet",
+    "category": "Bridal Ornaments",
+    "priceInr": 215000,
+    "weightGrams": 30.5,
+    "origin": "Coimbatore Atelier",
+    "craftStyle": "Traditional V-Shaped Bajubandh",
+    "stoneType": "Kemp Rubies, Emeralds & Pearls",
+    "description": "Iconic inverted-V temple armlet carved with twin peacocks and adjustable braided gold silk cord.",
+    "motifType": "peacock",
+    "image": "/src/assets/images/jewellery_30.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte",
+      "Classic 22K Yellow Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-052",
+    "name": "Jadai Billa 9-Piece Hair Ornament",
+    "category": "Bridal Ornaments",
+    "priceInr": 328000,
+    "weightGrams": 46.8,
+    "origin": "Madurai Craft House",
+    "craftStyle": "Graduated Braid Medallions",
+    "stoneType": "Kemp Rubies & Pearl Tassels",
+    "description": "Nine graduated circular temple medallions representing sacred motifs to adorn the bridal flower braid.",
+    "motifType": "lotus",
+    "image": "/src/assets/images/jewellery_24.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte",
+      "Classic 22K Yellow Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-053",
+    "name": "Kolusu Temple Gold Anklets",
+    "category": "Bridal Ornaments",
+    "priceInr": 192000,
+    "weightGrams": 27.4,
+    "origin": "Salem Silver & Gold Guild",
+    "craftStyle": "Flexible Bell-Drop Anklet Pair",
+    "stoneType": "Pure 22K Gold & Ghungroos",
+    "description": "Supple braided 22K gold bridal anklets lined with miniature temple bells and secure S-hook clasps.",
+    "motifType": "coin",
+    "image": "/src/assets/images/jewellery_47.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte",
+      "Classic 22K Yellow Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "sm-054",
+    "name": "Bridal Mukuthi Kemp Nose Ring",
+    "category": "Bridal Ornaments",
+    "priceInr": 58500,
+    "weightGrams": 8.2,
+    "origin": "Karaikudi Chettinad Guild",
+    "craftStyle": "Heritage Swan-Curve Nath",
+    "stoneType": "Uncut Diamond & Pearl Chain",
+    "description": "Delicate crescent nose ring accented with luminous uncut stones and an optional pearl ear-tuck chain.",
+    "motifType": "mango",
+    "image": "/src/assets/images/jewellery_08.jpg",
+    "purity": "22K (916) BIS Hallmarked",
+    "variants": [
+      "Antique Temple Matte",
+      "Classic 22K Yellow Gold"
+    ],
+    "inStock": true,
+    "featured": false
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Swarna Mahal – South Indian Bridal Jewellery",
+  "description": "Heirloom 22K South Indian bridal temple jewellery storefront featuring harams, jhumkas, vaddanams, bangles, wishlist, cart, GST checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
